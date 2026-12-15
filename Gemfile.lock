@@ -34,8 +34,9 @@ GEM
       csv
       mini_mime (>= 1.0.0)
       multi_xml (>= 0.5.2)
-    httpi (4.0.4)
+    httpi (4.1.0)
       base64
+      logger
       mutex_m
       nkf
       rack (>= 2.0, < 4)
